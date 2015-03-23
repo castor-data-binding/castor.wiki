@@ -1,14 +1,14 @@
 JDO
 
-    Java Data Objects: Standard, Simplified Access to Persistent Data
-    Using Castor JDO for SQL Mapping
-    Building an Open Source J2EE Weblogger
-    Persist data with Java Data Objects, Part 1
-    Get started with Castor JDO
-    Castor Mysql Mini Tutorial
-    Mapping Java Objects to a Database with Castor-JDO
-    Cultivating your relationship with Castor-JDO
-    Using CASTOR for DB Access from STRUTS
+* Java Data Objects: Standard, Simplified Access to Persistent Data
+* Using Castor JDO for SQL Mapping
+* Building an Open Source J2EE Weblogger
+* Persist data with Java Data Objects, Part 1
+* Get started with Castor JDO
+* Castor Mysql Mini Tutorial
+* Mapping Java Objects to a Database with Castor-JDO
+* Cultivating your relationship with Castor-JDO
+* Using CASTOR for DB Access from STRUTS
 
 XML
 

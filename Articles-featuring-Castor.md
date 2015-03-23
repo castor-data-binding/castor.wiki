@@ -12,8 +12,8 @@ JDO
 
 XML
 
-    XML Data Binding with Castor
-    XML Data Binding with Castor
-    Data binding with Castor
-    XML Data-Binding: Comparing Castor to .NET
-    Converting XML documents to Java objects with Castor XML
+* XML Data Binding with Castor
+* XML Data Binding with Castor
+* Data binding with Castor
+* XML Data-Binding: Comparing Castor to .NET
+* Converting XML documents to Java objects with Castor XML
